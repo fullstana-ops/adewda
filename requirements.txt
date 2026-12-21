@@ -1,0 +1,4 @@
+﻿flask
+flask-cors
+yandex-music
+gunicorn
